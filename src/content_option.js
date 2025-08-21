@@ -1,28 +1,28 @@
-const logotext = "JOHN";
+const logotext = "Shrinidhi";
 const meta = {
     title: "John Doe",
-    description: "I’m John Doe data scientist _ Full stack devloper,currently working in Berlin",
+    
 };
 
 const introdata = {
-    title: "I’m John Doe",
+    title: "I am Shrinidhi Kesavan",
     animated: {
-        first: "I love coding",
-        second: "I code cool websites",
-        third: "I develop mobile apps",
+        first: "Hardware Fanatic",
+        second: "Space Gal- Former Blue Origin Intern ",
+        third: "PCB Design Enthusiast",
     },
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum",
+    description: "Passionate about designing hardware that powers the future — from PCBs and embedded systems to spaceflight technology.",
     your_img_url: "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d",
 };
 
 const dataabout = {
-    title: "abit about my self",
-    aboutme: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent quis dolor id ligula semper elementum feugiat pretium nulla. Nunc non commodo dolor. Nunc mollis dignissim facilisis. Morbi ut magna ultricies.",
+    title: "About Myself",
+    aboutme: "Hello, my name is Shrinidhi Kesavan, and I am an incoming senior/graduate Electrical Engineering student at Rutgers University. My interest lie in designing hardware and PCB Design. I am super passionate about building hardware for the tech and space industries! Scroll down to learn more about me!",
 };
 const worktimeline = [{
-        jobtitle: "Designer of week",
-        where: "YAdfi",
-        date: "2020",
+        jobtitle: "Electrical Systems Intern",
+        where: "Blue Origin",
+        date: "May-Aug 2025",
     },
     {
         jobtitle: "Designer of week",
